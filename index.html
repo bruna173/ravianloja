@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ravian</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- FAIXA DE FRETE -->
+  <div class="top-message">
+    Frete grátis a partir de R$100
+  </div>
+
+  <!-- TOPO PRINCIPAL -->
+  <header class="main-header">
+    <div class="left-area">
+      <div class="hamburger" id="hamburger">☰</div>
+    </div>
+
+    <div class="logo-area">
+      <img src="ChatGPT_Image_20_de_dez._de_2025__15_55_30-removebg-preview.png" alt="Logo da loja">
+      <div class="logo-text">
+        <span class="store-name">Ravian</span>
+        <span class="store-subtitle">Papelaria Criativa</span>
+      </div>
+    </div>
+
+   <form class="search-bar" action="produtos.html" method="GET">
+  <input
+    type="text"
+    name="q"
+    placeholder="Pesquisar produtos..."
+    required
+  >
+  <button type="submit">🔍</button>
+</form>
+
+    <div class="cart" id="cart">
+      <i class="bx bx-cart"></i>
+    </div>
+  </header>
+
+  <!-- MENU MOBILE -->
+  <nav class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Início</a>
+  <a href="#categories">Categorias</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="#footer">Contato</a>
+</nav>
+
+  <!-- BANNER / CARROSSEL -->
+  <div class="carousel">
+    <img src="Purple Pink and Yellow Playful Stationery Sale Instagram Post.png" class="slide active" alt="Promoção Papelaria Ravian">
+    <img src="Apresentação de brainstorm diver" class="slide" alt="Ofertas Papelaria Ravian">
+    <img src="banner3.jpg" class="slide" alt="Volta às Aulas Ravian">
+
+    <!-- Controles -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+
+  <!-- SEÇÃO DE CATEGORIAS -->
+  <section class="categories" id="categories"></section>
+    <h2>Categorias</h2>
+    <div class="category-cards">
+      <div class="category-card">
+        <img src="caderno.jpg" alt="Cadernos">
+        <span>Cadernos</span>
+      </div>
+      <div class="category-card">
+        <img src="canetas.jpg" alt="Canetas">
+        <span>Canetas</span>
+      </div>
+      <div class="category-card">
+        <img src="adesivos.jpg" alt="Adesivos">
+        <span>Adesivos</span>
+      </div>
+      <div class="category-card">
+        <img src="papelaria.jpg" alt="Papelaria">
+        <span>Papelaria</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+  <section class="featured-products">
+    <h2>Produtos em Destaque</h2>
+    <div class="product-cards">
+      <div class="product-card">
+        <img src="produto1.jpg" alt="Produto 1">
+        <span class="product-name">Caderno Criativo</span>
+        <span class="product-price">R$25,00</span>
+        <button>Comprar</button>
+      </div>
+      <div class="product-card">
+        <img src="produto2.jpg" alt="Produto 2">
+        <span class="product-name">Caneta Colorida</span>
+        <span class="product-price">R$12,00</span>
+        <button>Comprar</button>
+      </div>
+      <div class="product-card">
+        <img src="produto3.jpg" alt="Produto 3">
+        <span class="product-name">Adesivos Fofos</span>
+        <span class="product-price">R$15,00</span>
+        <button>Comprar</button>
+      </div>
+      <div class="product-card">
+        <img src="produto4.jpg" alt="Produto 4">
+        <span class="product-name">Planner Mensal</span>
+        <span class="product-price">R$30,00</span>
+        <button>Comprar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÃO VER TODOS OS PRODUTOS -->
+   <div class="center-button">
+ <a href="produtos.html" class="see-products-btn">
+  Ver todos os produtos
+</a>
+</div>
+  <!-- RODAPÉ -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-section contact">
+        <h3>Contato</h3>
+        <p>Email: ravian.loja@gmail.com</p>
+        <p>Telefone: (16) 99184-1588</p>
+        <p>Endereço: Monte Alto-SP</p>
+      </div>
+      <div class="footer-section links">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="#">Sobre</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-section social">
+        <h3>Siga-nos</h3>
+        <div class="social-icons">
+          <a href="https://www.tiktok.com/@ravian.loja?_r=1&_t=ZS-92OJ1z7QRei" target="_blank" rel="noopener noreferrer">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M33.5 6c.7 3.9 3.6 7 7.5 7.6v5.4c-2.7.1-5.3-.7-7.5-2.2v11.6c0 5.9-4.8 10.6-10.7 10.6S12 34.3 12 28.4c0-5.5 4.2-10 9.7-10.6v5.6c-1.9.6-3.2 2.3-3.2 4.3 0 2.5 2 4.6 4.6 4.6s4.6-2 4.6-4.6V6h5.8z"
+              fill="#000000"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/ravian.loja?igsh=MTdiYzN5dTNhN3huZQ==" target="_blank" rel="noopener noreferrer">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="36" height="36" rx="9" ry="9" stroke="#000000" stroke-width="3"/>
+              <circle cx="24" cy="24" r="8" stroke="#000000" stroke-width="3"/>
+              <circle cx="33.5" cy="14.5" r="2.5" fill="#000000"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>©️ 2025 Ravian - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<link rel="stylesheet" href="style.css"
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos | Minha Loja</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- FAIXA FRETE -->
+  <div class="top-message">
+    Frete grátis a partir de R$100
+  </div>
+
+  <!-- HEADER (o mesmo do index) -->
+  <header class="main-header">
+    <div class="left-header">
+      <div class="hamburger" id="hamburger">☰</div>
+
+      <div class="logo-area">
+        <img src="ChatGPT_Image_20_de_dez._de_2025__15_55_30-removebg-preview.png" alt="Logo">
+        <div class="logo-text">
+          <span class="store-name">Ravian</span>
+          <span class="store-subtitle">Papelaria Criativa</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-bar">
+     <input
+    type="text"
+    name="q"
+    placeholder="Pesquisar produtos..."
+    required
+  >
+  <button type="submit">🔍</button>
+</form>
+    <div class="cart" id="cart">
+      <i class='bx bx-cart'></i>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Início</a>
+    <a href="#">Categorias</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="#footer">Contato</a>
+  </nav>
+
+  <!-- CONTEÚDO DA PÁGINA -->
+ <main class="products-page">
+
+  <h1 class="products-title">Todos os Produtos</h1>
+
+  <section class="products-grid">
+
+    <!-- PRODUTO -->
+    <div class="product-card">
+      <img src="img/marca-texto.jpg" alt="Marca Texto Pastel">
+      <h3 class="product-name">Marca Texto Pastel</h3>
+      <p class="product-price">R$ 12,90</p>
+    <button class="buy-btn" onclick="openProduct('marca-texto')">
+  Ver produto
+</button>
+    </div>
+
+    <!-- PRODUTO -->
+    <div class="product-card">
+      <img src="img/marca-pagina.jpg" alt="Marca Página Fofo">
+      <h3 class="product-name">Marca Página Fofo</h3>
+      <p class="product-price">R$ 6,90</p>
+    <button class="buy-btn" onclick="openProduct('marca-pagina')">
+  Ver produto
+</button>
+    </div>
+
+    <!-- PRODUTO -->
+    <div class="product-card">
+      <img src="img/caderno.jpg" alt="Caderno Criativo">
+      <h3 class="product-name">Caderno Criativo</h3>
+      <p class="product-price">R$ 29,90</p>
+    <button class="buy-btn" onclick="openProduct('caderno-criativo')">
+  Ver produto
+</button>
+    </div>
+
+  </section>
+</main>
+  <!-- RODAPÉ -->
+<footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-section contact">
+        <h3>Contato</h3>
+        <p>Email: ravian.loja@gmail.com</p>
+        <p>Telefone: (16) 99184-1588</p>
+        <p>Endereço: Monte Alto-SP</p>
+      </div>
+      <div class="footer-section links">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="#">Sobre</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-section social">
+        <h3>Siga-nos</h3>
+        <div class="social-icons">
+          <a href="https://www.tiktok.com/@ravian.loja?_r=1&_t=ZS-92OJ1z7QRei" target="_blank" rel="noopener noreferrer">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M33.5 6c.7 3.9 3.6 7 7.5 7.6v5.4c-2.7.1-5.3-.7-7.5-2.2v11.6c0 5.9-4.8 10.6-10.7 10.6S12 34.3 12 28.4c0-5.5 4.2-10 9.7-10.6v5.6c-1.9.6-3.2 2.3-3.2 4.3 0 2.5 2 4.6 4.6 4.6s4.6-2 4.6-4.6V6h5.8z"
+              fill="#000000"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/ravian.loja?igsh=MTdiYzN5dTNhN3huZQ==" target="_blank" rel="noopener noreferrer">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="36" height="36" rx="9" ry="9" stroke="#000000" stroke-width="3"/>
+              <circle cx="24" cy="24" r="8" stroke="#000000" stroke-width="3"/>
+              <circle cx="33.5" cy="14.5" r="2.5" fill="#000000"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>©️ 2025 Ravian - Todos os direitos reservados</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="text-align:center;">🛒 Meu Carrinho</h2>
+<div id="lista" class="produtos"></div>
+
+<script>
+let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+let lista = document.getElementById("lista");
+
+if (carrinho.length === 0) {
+  lista.innerHTML = "<p>Carrinho vazio</p>";
+}
+
+carrinho.forEach(item => {
+  let div = document.createElement("div");
+  div.className = "produto";
+  div.innerHTML = `<h3>${item.nome}</h3><p>R$ ${item.preco.toFixed(2)}</p>`;
+  lista.appendChild(div);
+});
+</script>
+
+</body>
+</html> 
